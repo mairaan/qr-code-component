@@ -1,0 +1,72 @@
+:root {
+  --color-white: hsl(0, 0%, 100%);
+  --color-slate-300: hsl(212, 45%, 89%);
+  --color-slate-500: hsl(216, 15%, 48%);
+  --color-slate-900: hsl(218, 44%, 22%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background-color: var(--color-slate-300);
+  font-family: "Outfit", sans-serif;
+  padding: 1rem; /* Prevents card component and attribution from touching screen edges */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-component {
+  background-color: var(--color-white);
+  width: 100%;
+  max-width: 20rem; /* 320px */
+  margin: auto 0; /* Centers the card vertically and pushes attribution to the bottom */
+  padding: 1rem 1rem 2.5rem 1rem;
+  text-align: center;
+  border-radius: 1.25rem;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.05);
+}
+
+.qr-image {
+  width: 100%;
+  height: auto;
+  display: block; /* Removes extra space below inline images */
+  border-radius: 0.625rem;
+  margin-bottom: 1.5rem;
+}
+
+.text-container {
+  padding: 0 0.75rem;
+}
+
+.title-text {
+  font-weight: 700;
+  font-size: 1.375rem; /* 22px */
+  color: var(--color-slate-900);
+  line-height: 1.2;
+  margin-bottom: 1rem;
+}
+
+.sub-text {
+  font-weight: 400;
+  font-size: 0.9375rem; /* 15px */
+  color: var(--color-slate-500);
+  line-height: 1.4;
+  letter-spacing: 0.2px;
+}
+
+.attribution {
+  font-size: 0.75rem; /* 12px */
+  text-align: center;
+  margin-top: 1rem;
+  color: var(--color-slate-900);
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
